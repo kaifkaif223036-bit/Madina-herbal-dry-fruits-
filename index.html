@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Madina Herbal & Dry Fruit - [Fresh quality with best price]</title>
+    <title>Madina Herbal & Dry Fruit - Fresh Quality with Best Price</title>
 
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -285,6 +285,76 @@
             -webkit-box-orient: vertical;
         }
         .product-price { color: #b07d2b; font-weight: 700; font-size: 0.9rem; margin-bottom: 0.7rem; }
+        .product-card-clickable { cursor: pointer; }
+
+        /* QUANTITY STEPPER */
+        .qty-select-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #f7f3e9;
+            border: 1px solid #eae2d3;
+            border-radius: 18px;
+            padding: 4px 6px;
+            margin-bottom: 0.5rem;
+            cursor: default;
+        }
+        .qty-mini-btn {
+            background: #3f5e27;
+            color: #fff;
+            border: none;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            font-size: 0.8rem;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1;
+        }
+        .qty-mini-btn:hover { background: #2c441a; }
+        .qty-mini-val { font-size: 0.72rem; font-weight: 600; color: #2d3b2d; }
+
+        .detail-qty-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #f7f3e9;
+            border: 1px solid #eae2d3;
+            border-radius: 22px;
+            padding: 8px 14px;
+            margin-bottom: 0.8rem;
+        }
+        .detail-qty-row .qty-mini-btn { width: 30px; height: 30px; font-size: 1rem; }
+        .detail-qty-row .qty-mini-val { font-size: 0.9rem; }
+        .detail-qty-label { font-size: 0.78rem; color: #728265; font-weight: 600; }
+
+        /* PRODUCT DETAIL MODAL */
+        .detail-modal-content { max-width: 520px; }
+        .detail-image-wrap { width: 100%; border-radius: 12px; overflow: hidden; margin-bottom: 1rem; background: #f2ece1; }
+        .detail-image-wrap img { width: 100%; height: 220px; object-fit: cover; display: block; }
+        .detail-name { font-size: 1.25rem; margin-bottom: 0.3rem; }
+        .detail-price { color: #b07d2b; font-weight: 700; font-size: 1.05rem; margin-bottom: 1rem; }
+        .detail-section { margin-bottom: 1rem; }
+        .detail-section h4 {
+            font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 0.85rem;
+            color: #3f5e27; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.35rem;
+            display: flex; align-items: center; gap: 6px;
+        }
+        .detail-section p { font-size: 0.88rem; color: #4a4a3f; line-height: 1.55; }
+        .detail-section ul { margin: 0; padding-left: 1.1rem; }
+        .detail-section ul li { font-size: 0.88rem; color: #4a4a3f; line-height: 1.6; }
+        .detail-add-btn {
+            background: #3f5e27; color: #fff; border: none; width: 100%;
+            padding: 0.85rem; border-radius: 22px; font-size: 0.95rem; font-weight: 700;
+            cursor: pointer; margin-top: 0.4rem; display: flex; align-items: center;
+            justify-content: center; gap: 8px; transition: 0.2s;
+        }
+        .detail-add-btn:hover { background: #2c441a; }
+        .detail-add-btn.added { background: #b07d2b; }
+
         .add-to-cart-btn {
             background: #3f5e27;
             color: #fff;
@@ -378,20 +448,6 @@
             display: none; background: #f4efe4; border: 1px dashed #b07d2b;
             padding: 10px; border-radius: 8px; font-size: 0.85rem; margin-bottom: 1rem; color: #2d3b2d;
         }
-
-        .action-buttons { display: flex; gap: 10px; margin-top: 10px; }
-        .btn-email {
-            background: #2980b9; color: white; border: none; flex: 1;
-            padding: 0.75rem; border-radius: 20px; font-size: 0.85rem; cursor: pointer; font-weight: 600;
-            display: flex; align-items: center; justify-content: center; gap: 6px;
-        }
-        .btn-email:hover { background: #21618c; }
-        .btn-whatsapp {
-            background: #25d366; color: white; border: none; flex: 1;
-            padding: 0.75rem; border-radius: 20px; font-size: 0.85rem; cursor: pointer; font-weight: 600;
-            display: flex; align-items: center; justify-content: center; gap: 6px;
-        }
-        .btn-whatsapp:hover { background: #1eb854; }
 
         .btn-place-order {
             background: #3f5e27;
@@ -509,7 +565,7 @@
     <section class="hero" id="about">
         <div class="hero-text">
             <h2>Natural Goodness<br><em>for a</em> Healthier Life</h2>
-            <p>[fresh quality with best price] &mdash; explore our herbal roots &amp; seeds, premium dry fruits, and pure honey.</p>
+            <p>[Fresh quality with best price] &mdash; explore our herbal roots &amp; seeds, premium dry fruits, and pure honey.</p>
             <div class="hero-buttons">
                 <a href="#products-start" class="btn-primary-custom">Shop Now</a>
                 <a href="https://wa.me/923092700965" target="_blank" class="btn-secondary-custom">Contact Us</a>
@@ -530,7 +586,6 @@
             </div>
         </div>
         <div class="feature-card">
-            <!-- UPDATED WITH DRY FRUIT IMAGE -->
             <img src="https://i.ibb.co/bg4dF9C9/dry-almonds-500x500-1.jpg" alt="Premium Dry Fruits" class="feature-card-img">
             <div>
                 <h4>Premium Dry Fruits</h4>
@@ -635,7 +690,6 @@
 
             <div id="order-input-view">
                 <h3>Customer Details</h3>
-                <!-- FORMSPREE INTEGRATION: submitted automatically via JS, customer never leaves the site -->
                 <form class="checkout-form" id="checkout-form" action="https://formspree.io/f/xbgljond" method="POST">
                     <label for="cust-name">Full Name</label>
                     <input type="text" id="cust-name" name="Customer Name" placeholder="Enter your full name" required>
@@ -652,14 +706,12 @@
                     <label for="cust-address">Delivery Address</label>
                     <textarea id="cust-address" name="Delivery Address" rows="2" placeholder="Street or House Address" required></textarea>
 
-                    <!-- PAYMENT METHOD SELECTOR -->
                     <label for="payment-method">Payment Method</label>
                     <select id="payment-method" name="Payment Method" onchange="toggleBankDetails()">
                         <option value="Cash on Delivery (COD)">Cash on Delivery (COD)</option>
                         <option value="Online Payment (Bank / EasyPaisa)">Online Payment (Bank Transfer / EasyPaisa)</option>
                     </select>
 
-                    <!-- BANK & EASYPAISA DETAILS BOX -->
                     <div class="bank-details-box" id="bank-info">
                         <strong style="color:#b07d2b; font-size:0.95rem;">Payment Account Details:</strong><br>
                         • <strong>EasyPaisa:</strong> 03467224956<br>
@@ -667,7 +719,6 @@
                         <small style="display:block; margin-top:4px; color:#555;"><i>* Payment bhejne ke baad screenshot receipt zaroor share karein.</i></small>
                     </div>
 
-                    <!-- HIDDEN FIELDS FOR CART DETAILS & TOTAL IN EMAIL -->
                     <input type="hidden" name="_subject" value="New Order - Madina Herbal & Dry Fruit">
                     <textarea id="hidden-order-details" name="Order Details" style="display:none;"></textarea>
                     <input type="hidden" id="hidden-grand-total" name="Grand Total" value="">
@@ -678,7 +729,7 @@
                 </form>
             </div>
 
-            <!-- ON-SITE ORDER CONFIRMATION + PRINTABLE RECEIPT (shown after order is sent) -->
+            <!-- ON-SITE ORDER CONFIRMATION + PRINTABLE RECEIPT -->
             <div id="order-success-view" class="order-success-view" style="display:none;">
                 <div class="success-icon"><i class="fas fa-check"></i></div>
                 <h2>Order Received!</h2>
@@ -714,6 +765,49 @@
         </div>
     </div>
 
+    <!-- PRODUCT DETAIL MODAL -->
+    <div class="modal-overlay" id="product-detail-modal">
+        <div class="modal-content detail-modal-content">
+            <span class="close-modal" onclick="closeProductDetail()">&times;</span>
+
+            <div class="detail-image-wrap">
+                <img id="detail-image" src="" alt="">
+            </div>
+            <h2 class="detail-name" id="detail-name"></h2>
+            <div class="detail-price" id="detail-price"></div>
+
+            <div class="detail-section">
+                <h4><i class="fas fa-info-circle"></i> About</h4>
+                <p id="detail-about"></p>
+            </div>
+            <div class="detail-section">
+                <h4><i class="fas fa-heartbeat"></i> Benefits</h4>
+                <ul id="detail-benefits"></ul>
+            </div>
+            <div class="detail-section">
+                <h4><i class="fas fa-award"></i> Quality</h4>
+                <p id="detail-quality"></p>
+            </div>
+            <div class="detail-section">
+                <h4><i class="fas fa-utensils"></i> How to Use</h4>
+                <p id="detail-use"></p>
+            </div>
+
+            <div class="detail-qty-row" id="detail-qty-row">
+                <span class="detail-qty-label">Quantity</span>
+                <div style="display:flex; align-items:center; gap:12px;">
+                    <button type="button" class="qty-mini-btn" id="detail-qty-minus">&minus;</button>
+                    <span class="qty-mini-val" id="detail-qty-val" data-product-id=""></span>
+                    <button type="button" class="qty-mini-btn" id="detail-qty-plus">+</button>
+                </div>
+            </div>
+
+            <button type="button" class="detail-add-btn" id="detail-add-btn">
+                <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+        </div>
+    </div>
+
     <!-- FOOTER -->
     <footer id="contact">
         <p>&copy; 2026 Madina Herbal & Dry Fruit. All Rights Reserved.</p>
@@ -722,20 +816,25 @@
 
     <!-- JAVASCRIPT LOGIC -->
     <script>
-        // 1. HERBAL PRODUCTS & SEEDS CATEGORY
         const herbalProducts = [
             { id: 101, name: 'Dry Pumpkin Seeds', price: 2200, displayPrice: '550 / 250g', unitType: '250g', image: 'https://i.ibb.co/XZ5YGpCF/dry-pumpkin-seeds-500x500.jpg' },
             { id: 102, name: 'Sunflower Seeds', price: 1000, displayPrice: '250 / 250g', unitType: '250g', image: 'https://i.ibb.co/0p0H75V3/7df37c6eb75ee4647cc3805a52c8354d.jpg' },
             { id: 103, name: 'White Till Seed', price: 800, displayPrice: '200 / 250g', unitType: '250g', image: 'https://i.ibb.co/k2WNpB2j/white-till-seed.jpg' },
             { id: 104, name: 'Dried Safed Musli Roots', price: 1500, displayPrice: '150 / 10g (Min 50g)', unitType: 'gram10', minQty: 50, stepQty: 10, image: 'https://i.ibb.co/v6KPRyYG/dried-safed-musli-roots-500x500.jpg' },
-            { id: 105, name: 'Herbal Special Item', price: 4000, displayPrice: '200 / 50g (Min 50g)', unitType: 'gram50', minQty: 50, stepQty: 50, image: 'https://i.ibb.co/C5bB8rJC/71hn-TMAg99-L-AC-UF1000-1000-QL80.jpg' },
+            { id: 105, name: 'White Musli (Indian)', price: 15000, displayPrice: '750 / 50g (Min 50g)', unitType: 'gram50', minQty: 50, stepQty: 50, image: 'https://i.ibb.co/C5bB8rJC/71hn-TMAg99-L-AC-UF1000-1000-QL80.jpg' },
             { id: 106, name: 'Herbal Powder Pack (250g)', price: 250, displayPrice: '250 / Packet', unitType: 'packet', image: 'https://i.ibb.co/9mHkX5mY/1789223122209.png' },
             { id: 107, name: 'Special Herbal Mix (500g)', price: 500, displayPrice: '500 / Packet', unitType: 'packet', image: 'https://i.ibb.co/cKQS8gqs/1789224100781.png' },
             { id: 108, name: 'Herbal Special Pack', price: 300, displayPrice: '300 / Packet', unitType: 'packet', image: 'https://i.ibb.co/ZZdTSbL/download.jpg' },
-            { id: 109, name: 'Flax Seeds', price: 250, displayPrice: '250 / Packet', unitType: 'packet', image: 'https://i.ibb.co/8nW5KxBj/download-1.jpg' }
+            { id: 109, name: 'Flax Seeds', price: 250, displayPrice: '250 / Packet', unitType: 'packet', image: 'https://i.ibb.co/8nW5KxBj/download-1.jpg' },
+            { id: 110, name: 'Chia Seeds', price: 450, displayPrice: '450 / Packet', unitType: 'packet', image: 'https://i.ibb.co/CKkkzg6D/download-2.jpg' },
+            { id: 111, name: 'Zulfe Draz Oil', price: 800, displayPrice: '800 / Bottle', unitType: 'bottle', image: 'https://i.ibb.co/4g1N1yX3/ee09ecbf-b4e7-44d3-8aaf-2bbef6d68666.jpg' },
+            { id: 112, name: 'Rosemary Oil', price: 650, displayPrice: '650 / Bottle', unitType: 'bottle', image: 'https://i.ibb.co/p63Bbf42/IMG-20260922-141909.jpg' },
+            { id: 113, name: 'Amla Oil', price: 450, displayPrice: '450 / Bottle', unitType: 'bottle', image: 'https://i.ibb.co/Hf7sg8RG/Gemini-Generated-Image-34u4d334u4d334u4.jpg' },
+            { id: 114, name: 'Coconut Oil', price: 400, displayPrice: '400 / Bottle', unitType: 'bottle', image: 'https://i.ibb.co/PzDR1JS4/3f4bd24d-e1f5-4274-a2a9-f8ab6a8ed4a2.png' },
+            { id: 115, name: 'Castor Oil', price: 430, displayPrice: '430 / Bottle', unitType: 'bottle', image: 'https://i.ibb.co/Q77DvGc9/image-937ff052.jpg' },
+            { id: 116, name: 'Almond Oil', price: 900, displayPrice: '900 / Bottle', unitType: 'bottle', image: 'https://i.ibb.co/FqqnsHZs/2daa02e9-a49b-40ec-b2ca-d7c9c9d9fc86.png' }
         ];
 
-        // 2. DRY FRUITS - NUTS & SEEDS CATEGORY
         const dryFruitNuts = [
             { id: 1, name: 'American Almond Giri', price: 3400, displayPrice: '3400 / kg', unitType: 'kg', image: 'https://i.ibb.co/bg4dF9C9/dry-almonds-500x500-1.jpg' },
             { id: 2, name: 'Magaz Badam Gurbandi', price: 3000, displayPrice: '3000 / kg', unitType: 'kg', image: 'https://i.ibb.co/YFTRZfBX/images-11.jpg' },
@@ -748,7 +847,6 @@
             { id: 17, name: 'Chilgoza Kernel (Chilgoza Giri)', price: 9900, displayPrice: '9900 / kg', unitType: 'kg', image: 'https://i.ibb.co/Jw5wd3Kp/S186ab039b1354c7eb5b41ed12833a0af-U.jpg' }
         ];
 
-        // 3. DRY FRUITS - DATES, APRICOTS & HONEY CATEGORY
         const dryFruitDatesHoney = [
             { id: 18, name: 'Fresh Zahidi Dates (Zahidi Khajoor)', price: 480, displayPrice: '480 / kg', unitType: 'kg', image: 'https://i.ibb.co/qY7gNDg3/fresh-zahidi-dates-500x500.jpg' },
             { id: 19, name: 'Rabbi Dates (Rabbi Khajoor)', price: 800, displayPrice: '800 / kg', unitType: 'kg', image: 'https://i.ibb.co/cWsyRkd/Khajoor-Rabbi-Dates-Rabbi.webp' },
@@ -764,29 +862,125 @@
         ];
 
         const allProducts = [...herbalProducts, ...dryFruitNuts, ...dryFruitDatesHoney];
-        let cart = [];
 
-        // State to keep track of expanded categories
-        const categoryState = {
-            herbal: false,
-            nuts: false,
-            'dates-honey': false
+        const PRODUCT_DESCRIPTIONS = {
+            1: { about: 'Premium whole almonds imported for their rich, buttery flavour and satisfying crunch — a daily favourite for snacking and cooking.', benefits: ['Rich source of protein and healthy fats', 'Good source of Vitamin E and fibre', 'Supports heart and brain health when eaten regularly'], quality: 'Hand-sorted for size and freshness, and stored in a cool, dry place to keep the natural oils from turning rancid.', use: 'Eat as a snack, soak overnight for easier digestion, or add to milk, desserts, and traditional sheer khurma.' },
+            2: { about: 'Local Gurbandi almond kernels, smaller and denser than imported varieties, prized in South Asian households for their rich taste.', benefits: ['High in protein, fibre and healthy monounsaturated fat', 'Contains magnesium and Vitamin E', 'A traditional energy-boosting snack'], quality: 'Cleaned and graded by hand to remove broken or discoloured pieces.', use: 'Great for roasting, grinding into badam powder for milk, or using in halwa and mithai.' },
+            3: { about: 'Thin-shelled walnuts that crack open easily by hand, revealing fresh, oil-rich kernels inside.', benefits: ['One of the best plant sources of Omega-3 fatty acids', 'Supports brain and heart health', 'Naturally cholesterol-free'], quality: 'Sourced fresh with thin, easy-to-crack shells and minimal kernel wastage.', use: 'Crack and eat as a snack, or use the kernels in baking, salads, and desserts.' },
+            4: { about: 'Ready-to-eat walnut kernels — no cracking required, just pure walnut goodness.', benefits: ['Excellent source of Omega-3 fatty acids and antioxidants', 'Supports heart and brain function', 'Convenient, mess-free snacking'], quality: 'Carefully shelled and checked to keep kernels whole and fresh.', use: 'Perfect for snacking on the go, or adding to oatmeal, salads, and baked goods.' },
+            5: { about: 'Roasted and lightly salted cashew nuts with a creamy texture and savoury finish.', benefits: ['Good source of protein, copper and magnesium', 'Supports bone and immune health', 'A satisfying, energy-dense snack'], quality: 'Roasted in small batches for even colour and consistent crunch.', use: 'Perfect tea-time snack, or use in pulao, korma, and festive sweets.' },
+            6: { about: 'Plain, unsalted cashew nuts with a naturally sweet, buttery taste.', benefits: ['Rich in healthy fats and minerals like zinc and iron', 'Naturally low in sugar', 'Versatile for both sweet and savoury dishes'], quality: 'Selected for uniform size and creamy white colour.', use: 'Eat raw as a snack, or use in curries, kheer, and cashew-based gravies.' },
+            7: { about: 'Roasted, salted pistachios in shell — a classic, flavourful snacking nut.', benefits: ['High in protein and fibre', 'Contains antioxidants and healthy fats', 'Supports heart health'], quality: 'Selected for well-opened shells and bright green kernels.', use: 'Great for snacking, garnishing desserts, or adding to festive nut mixes.' },
+            16: { about: 'A hearty peanut and thin-shelled almond mix, combining everyday crunch with premium almond flavour.', benefits: ['Good source of plant protein and healthy fats', 'Budget-friendly way to enjoy a nut mix', 'Filling and energy-boosting'], quality: 'Mixed fresh in-house from quality-checked peanuts and almonds.', use: 'Perfect for daily snacking, tea-time, or as a topping for chaat.' },
+            17: { about: 'Premium peeled pine nut kernels (chilgoza) — a rare, prized delicacy known for its rich, buttery taste.', benefits: ['High in healthy fats and plant protein', 'Contains Vitamin E and antioxidants', 'A traditional winter energy food'], quality: 'Hand-peeled and sorted for size — a limited, seasonal specialty item.', use: 'Enjoy roasted as a snack, or use in pulao, desserts, and premium nut mixes.' },
+            18: { about: 'Golden-brown Zahidi dates with a firm bite and mildly sweet, nutty flavour.', benefits: ['Natural source of quick energy and dietary fibre', 'Contains potassium and iron', 'A wholesome alternative to processed sugar'], quality: 'Freshly packed to preserve natural moisture and flavour.', use: 'Enjoy as a snack, break your fast with them, or add to desserts and smoothies.' },
+            19: { about: 'Soft, dark Rabbi dates with a rich, caramel-like sweetness.', benefits: ['Good source of energy, fibre and minerals', 'Naturally sweet — a healthier sugar alternative', 'Traditionally used to boost stamina'], quality: 'Selected for softness and freshness, free from added sugar syrup.', use: 'Eat as is, stuff with nuts, or use in date-based sweets and energy balls.' },
+            20: { about: 'Soft, moist Muzafati dates known for their deep sweetness and smooth texture.', benefits: ['Rich in natural sugars for quick energy', 'Contains fibre, potassium and iron', 'Popular choice for iftar and gifting'], quality: 'Sourced for consistent softness and rich colour.', use: 'Perfect for iftar, gifting boxes, or as a natural sweetener in desserts.' },
+            8: { about: 'Naturally dried apricots with a tangy-sweet flavour and chewy texture.', benefits: ['Good source of fibre, Vitamin A and potassium', 'Supports healthy digestion', 'A wholesome snack between meals'], quality: 'Sun-dried and cleaned, free from artificial colouring.', use: 'Eat as a snack, soak for a softer bite, or add to trail mixes and desserts.' },
+            9: { about: 'A special grade of dried apricots, larger and more flavourful, selected for premium quality.', benefits: ['Rich in fibre and antioxidants', 'Supports healthy digestion', 'Natural energy booster'], quality: 'Hand-picked for size, colour and freshness.', use: 'Great for snacking, gifting, or use in jams and desserts.' },
+            10: { about: 'Naturally dried figs with a soft, chewy texture and delicate sweetness.', benefits: ['High in dietary fibre and calcium', 'Supports digestive and bone health', 'A natural, nutrient-dense sweet treat'], quality: 'Sun-dried and hand-sorted to remove any damaged pieces.', use: 'Eat as a snack, soak in milk overnight, or add to desserts and cereal.' },
+            11: { about: 'Golden, seedless raisins with a soft texture and naturally sweet taste.', benefits: ['Good source of iron and antioxidants', 'Provides quick, natural energy', 'Supports healthy digestion'], quality: 'Cleaned and sorted for size and uniform golden colour.', use: 'Perfect for snacking, baking, or garnishing pulao and desserts.' },
+            12: { about: 'Dark, seedless raisins with a rich, deep sweetness and slightly tangy note.', benefits: ['Good source of iron, potassium and antioxidants', 'Supports blood health', 'Naturally sweet, energy-rich snack'], quality: 'Sun-dried and cleaned for freshness and consistent size.', use: 'Eat as a snack, soak overnight, or use in desserts and herbal remedies.' },
+            13: { about: 'Dried whole coconut kernel with a rich, nutty aroma and natural sweetness.', benefits: ['Good source of healthy fats and fibre', 'Contains minerals like manganese and copper', 'Traditionally used in South Asian sweets'], quality: 'Selected for freshness and full, well-dried kernels.', use: 'Grate for desserts, use in curries, or offer during religious rituals.' },
+            14: { about: 'Light, crunchy roasted fox nuts (makhana), a popular low-calorie snack.', benefits: ['Low in fat, good source of protein and fibre', 'Naturally gluten-free', 'A light, guilt-free snacking option'], quality: 'Selected for large, evenly puffed grains.', use: 'Roast lightly with ghee and spices, or add to kheer and curries.' },
+            15: { about: 'Pure, raw honey harvested naturally and left unprocessed to retain its authentic taste and texture.', benefits: ['Natural source of antioxidants', 'Traditionally used as a natural sweetener and to soothe the throat', 'Free from added sugar or preservatives'], quality: 'Sourced directly from trusted beekeepers and checked for purity.', use: 'Use as a natural sweetener in tea, on bread, or mixed with warm water.' },
+            101: { about: 'Naturally dried pumpkin seeds with a mild, nutty flavour and satisfying crunch.', benefits: ['Rich in magnesium, zinc and plant protein', 'Contains healthy fats', 'A wholesome snack between meals'], quality: 'Cleaned and dried naturally without added preservatives.', use: 'Snack on them roasted, or sprinkle over salads, soups and yogurt.' },
+            102: { about: 'Dried sunflower seeds with a light, nutty taste — a popular everyday snack.', benefits: ['Good source of Vitamin E and healthy fats', 'Contains protein and fibre', 'Supports skin and heart health'], quality: 'Sorted for size and freshness.', use: 'Eat roasted as a snack, or add to bread, salads and granola.' },
+            103: { about: 'Fine white sesame seeds with a delicate, nutty flavour, widely used in South Asian cooking.', benefits: ['Good source of calcium and healthy fats', 'Contains plant protein and fibre', 'Traditionally used in winter foods for warmth'], quality: 'Cleaned and sieved to remove husk and impurities.', use: 'Sprinkle on bread and sweets, or use in gajak, chikki, and tahini.' },
+            104: { about: 'Dried Safed Musli roots, a well-known herbal root used in traditional wellness practices.', benefits: ['Traditionally used as a general health tonic', 'Believed to support stamina and vitality', 'Used in herbal formulations for overall strength'], quality: 'Naturally sun-dried and stored carefully to preserve potency.', use: 'Typically boiled or ground into powder as guided by a hakeem/herbalist. Minimum order 50g.' },
+            105: { about: 'Indian White Musli root, a well-regarded herbal root traditionally used in tonic and wellness preparations.', benefits: ['Traditionally used to support energy and overall wellness', 'A common ingredient in herbal tonics', 'Valued in traditional Unani/herbal medicine'], quality: 'Sourced from trusted herbal suppliers and stored properly to retain freshness.', use: 'Used in small quantities as advised by a herbalist. Minimum order 50g.' },
+            106: { about: 'A ready-made herbal powder blend, prepared for convenient everyday use.', benefits: ['Convenient, pre-measured herbal blend', 'Easy to mix into water, milk or food', 'Made from natural herbal ingredients'], quality: 'Packed fresh in sealed 250g packets to lock in quality.', use: 'Mix as directed with water or milk, or as guided by a herbalist.' },
+            107: { about: 'A larger 500g pack of our special herbal mix, ideal for regular use.', benefits: ['Economical larger pack for regular users', 'Blended from quality herbal ingredients', 'Convenient for households and clinics'], quality: 'Freshly packed and sealed to maintain potency.', use: 'Use as directed with water, milk, or food.' },
+            108: { about: 'A curated herbal pack combining select natural ingredients for everyday wellness use.', benefits: ['Convenient all-in-one herbal pack', 'Made from natural, carefully selected ingredients', 'Suitable for regular household use'], quality: 'Packed fresh and checked before dispatch.', use: 'Use as directed, or as guided by a herbalist.' },
+            109: { about: 'Whole flax seeds (alsi), a nutrient-dense seed popular in traditional and modern diets alike.', benefits: ['Rich in Omega-3 fatty acids and fibre', 'Supports digestive health', 'A good plant-based Omega-3 source'], quality: 'Cleaned and sieved for purity.', use: 'Grind fresh and add to roti dough, smoothies, or sprinkle over food.' },
+            110: { about: 'Nutrient-dense chia seeds, a popular superfood known for their ability to absorb liquid and form a gel-like texture.', benefits: ['Rich in Omega-3 fatty acids and fibre', 'Good source of plant protein and calcium', 'Helps keep you full and supports digestion'], quality: 'Cleaned and packed fresh to retain nutrition and freshness.', use: 'Soak in water, milk, or juice for a few minutes, then add to smoothies, yogurt, or desserts.' },
+            111: { about: 'A traditional herbal hair oil formulated to nourish the scalp and support long, healthy hair.', benefits: ['Traditionally used to nourish hair roots', 'Helps moisturise a dry scalp', 'Regular use is believed to support hair growth and strength'], quality: 'Prepared using traditional herbal ingredients and bottled for freshness.', use: 'Massage gently into the scalp and hair a few times a week; leave on for at least an hour or overnight before washing.' },
+            112: { about: 'Pure rosemary oil, a popular herbal oil known for its refreshing aroma and use in hair and scalp care.', benefits: ['Traditionally used to support scalp health', 'Known for its refreshing, herbal fragrance', 'A popular natural addition to hair care routines'], quality: 'Sourced for purity and bottled to preserve its natural properties.', use: 'Massage a few drops into the scalp, or mix with a carrier oil before applying to hair.' },
+            113: { about: 'Amla (Indian gooseberry) oil, a traditional herbal oil long used in South Asian hair care.', benefits: ['Traditionally used to nourish and strengthen hair', 'Rich in natural antioxidants from Amla', 'A staple in traditional hair care routines'], quality: 'Prepared from quality Amla extract and bottled for freshness.', use: 'Apply to scalp and hair, massage gently, and leave on before washing as part of a regular hair care routine.' },
+            114: { about: 'Pure coconut oil, a versatile natural oil used for hair, skin, and everyday cooking.', benefits: ['Moisturises skin and hair naturally', 'Traditionally used as a hair conditioning treatment', 'Multi-purpose — suitable for cooking and skincare'], quality: 'Cold-pressed and bottled to retain its natural aroma and properties.', use: 'Use for hair oiling, as a skin moisturiser, or in cooking as per your preference.' },
+            115: { about: 'Pure castor oil, a thick, nourishing oil traditionally used for hair and skin care.', benefits: ['Traditionally used to condition hair and scalp', 'Deeply moisturising for dry skin and hair', 'A natural remedy valued in traditional beauty routines'], quality: 'Sourced for purity and bottled to maintain its thick, natural consistency.', use: 'Massage into scalp, eyebrows, or eyelashes, or mix with a lighter oil for easier application.' },
+            116: { about: 'Pure almond oil, a light, nourishing oil popular in skin and hair care routines.', benefits: ['Rich in Vitamin E and healthy fats', 'Lightweight — absorbs easily into skin and hair', 'Traditionally used to nourish and soften skin'], quality: 'Sourced for purity and bottled to preserve its light texture and aroma.', use: 'Massage into skin or hair, or use a few drops as a natural moisturiser.' }
         };
+
+        allProducts.forEach(p => {
+            p.desc = PRODUCT_DESCRIPTIONS[p.id] || {
+                about: `${p.name}, sourced fresh for quality and taste.`,
+                benefits: ['Naturally sourced', 'Good for everyday use'],
+                quality: 'Checked for freshness before packing.',
+                use: 'Enjoy as a snack or use in your favourite recipes.'
+            };
+        });
+
+        let cart = [];
+        const cardQty = {};
+
+        function getUnitStep(product) {
+            if (product.unitType === 'gram10') return product.stepQty || 10;
+            if (product.unitType === 'gram50') return product.stepQty || 50;
+            if (product.unitType === 'packet' || product.unitType === 'bottle') return 1;
+            return 0.25;
+        }
+
+        function getUnitMin(product) {
+            if (product.unitType === 'gram10' || product.unitType === 'gram50') return product.minQty || 50;
+            if (product.unitType === 'packet' || product.unitType === 'bottle') return 1;
+            return 0.25;
+        }
+
+        function getDefaultQty(product) {
+            if (product.unitType === 'gram10' || product.unitType === 'gram50') return product.minQty || 50;
+            if (product.unitType === 'packet' || product.unitType === 'bottle') return 1;
+            if (product.unitType === '250g') return 0.25;
+            return 1;
+        }
+
+        function formatUnitQty(product, val) {
+            if (product.unitType === 'gram10' || product.unitType === 'gram50') return `${val} g`;
+            if (product.unitType === 'packet') return `${val} pkt`;
+            if (product.unitType === 'bottle') return `${val} btl`;
+            if (val < 1) return `${Math.round(val * 1000)} g`;
+            return `${val} kg`;
+        }
+
+        allProducts.forEach(p => { cardQty[p.id] = getDefaultQty(p); });
+
+        function adjustQty(productId, direction) {
+            const product = allProducts.find(p => p.id === productId);
+            const step = getUnitStep(product);
+            const min = getUnitMin(product);
+            let val = Math.round((cardQty[productId] + direction * step) * 1000) / 1000;
+            if (val < min) val = min;
+            cardQty[productId] = val;
+
+            const cardSpan = document.getElementById(`cardqty-${productId}`);
+            if (cardSpan) cardSpan.innerText = formatUnitQty(product, val);
+
+            const detailSpan = document.getElementById('detail-qty-val');
+            if (detailSpan && detailSpan.dataset.productId == productId) {
+                detailSpan.innerText = formatUnitQty(product, val);
+            }
+        }
+
+        const categoryState = { herbal: false, nuts: false, 'dates-honey': false };
 
         function createProductCard(product) {
             return `
-                <div class="product-card">
+                <div class="product-card product-card-clickable" onclick="openProductDetail(${product.id})">
                     <img src="${product.image}" alt="${product.name}" onerror="this.src='https://via.placeholder.com/240x170?text=Madina+Herbal'">
                     <div class="product-details">
                         <div class="product-title">${product.name}</div>
                         <div class="product-price">Rs. ${product.displayPrice}</div>
-                        <button class="add-to-cart-btn" onclick="addToCart(${product.id})">Add to Cart</button>
+                        <div class="qty-select-row" onclick="event.stopPropagation()">
+                            <button type="button" class="qty-mini-btn" onclick="adjustQty(${product.id}, -1)">&minus;</button>
+                            <span class="qty-mini-val" id="cardqty-${product.id}">${formatUnitQty(product, cardQty[product.id])}</span>
+                            <button type="button" class="qty-mini-btn" onclick="adjustQty(${product.id}, 1)">+</button>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="event.stopPropagation(); addToCart(${product.id})">Add to Cart</button>
                     </div>
                 </div>
             `;
         }
 
-        // Render Grid with limit (4 items initially)
         function renderCategoryGrid(gridId, products, isExpanded) {
             const listToRender = isExpanded ? products : products.slice(0, 4);
             document.getElementById(gridId).innerHTML = listToRender.map(createProductCard).join('');
@@ -798,7 +992,6 @@
             renderCategoryGrid('grid-dates-honey', dryFruitDatesHoney, categoryState['dates-honey']);
         }
 
-        // Toggle Show More / Show Less
         function toggleShowMore(category) {
             categoryState[category] = !categoryState[category];
             const btn = document.getElementById(`btn-${category}`);
@@ -811,14 +1004,44 @@
                 renderCategoryGrid('grid-dates-honey', dryFruitDatesHoney, categoryState['dates-honey']);
             }
 
-            if (categoryState[category]) {
-                btn.innerHTML = 'Show Less <i class="fas fa-chevron-up"></i>';
-            } else {
-                btn.innerHTML = 'Show More <i class="fas fa-chevron-down"></i>';
-            }
+            btn.innerHTML = categoryState[category] ? 'Show Less <i class="fas fa-chevron-up"></i>' : 'Show More <i class="fas fa-chevron-down"></i>';
         }
 
-        // LIVE SEARCH
+        function openProductDetail(productId) {
+            const product = allProducts.find(p => p.id === productId);
+            if (!product) return;
+
+            document.getElementById('detail-image').src = product.image;
+            document.getElementById('detail-image').alt = product.name;
+            document.getElementById('detail-name').innerText = product.name;
+            document.getElementById('detail-price').innerText = `Rs. ${product.displayPrice}`;
+            document.getElementById('detail-about').innerText = product.desc.about;
+            document.getElementById('detail-quality').innerText = product.desc.quality;
+            document.getElementById('detail-use').innerText = product.desc.use;
+            document.getElementById('detail-benefits').innerHTML = product.desc.benefits.map(b => `<li>${b}</li>`).join('');
+
+            const detailQtyVal = document.getElementById('detail-qty-val');
+            detailQtyVal.dataset.productId = product.id;
+            detailQtyVal.innerText = formatUnitQty(product, cardQty[product.id]);
+            document.getElementById('detail-qty-minus').onclick = function () { adjustQty(product.id, -1); };
+            document.getElementById('detail-qty-plus').onclick = function () { adjustQty(product.id, 1); };
+
+            const addBtn = document.getElementById('detail-add-btn');
+            addBtn.classList.remove('added');
+            addBtn.innerHTML = '<i class="fas fa-cart-plus"></i> Add to Cart';
+            addBtn.onclick = function () {
+                addToCart(product.id);
+                addBtn.classList.add('added');
+                addBtn.innerHTML = '<i class="fas fa-check"></i> Added to Cart';
+            };
+
+            document.getElementById('product-detail-modal').style.display = 'flex';
+        }
+
+        function closeProductDetail() {
+            document.getElementById('product-detail-modal').style.display = 'none';
+        }
+
         function filterProducts() {
             const query = document.getElementById('search-input').value.toLowerCase().trim();
             const resultsWrapper = document.getElementById('search-results-wrapper');
@@ -845,28 +1068,13 @@
 
         function addToCart(productId) {
             const product = allProducts.find(p => p.id === productId);
+            const qtyToAdd = cardQty[productId] !== undefined ? cardQty[productId] : getDefaultQty(product);
             const existingItem = cart.find(item => item.id === productId);
 
             if (existingItem) {
-                if (product.unitType === 'gram10') {
-                    existingItem.quantity += 10;
-                } else if (product.unitType === 'gram50') {
-                    existingItem.quantity += 50;
-                } else if (product.unitType === '250g') {
-                    existingItem.quantity += 0.25;
-                } else if (product.unitType === 'packet') {
-                    existingItem.quantity += 1;
-                } else {
-                    existingItem.quantity = Math.round((existingItem.quantity + 0.25) * 100) / 100;
-                }
+                existingItem.quantity = Math.round((existingItem.quantity + qtyToAdd) * 1000) / 1000;
             } else {
-                if (product.unitType === 'gram10' || product.unitType === 'gram50') {
-                    cart.push({ ...product, quantity: product.minQty || 50 });
-                } else if (product.unitType === 'packet') {
-                    cart.push({ ...product, quantity: 1 });
-                } else {
-                    cart.push({ ...product, quantity: 0.25 });
-                }
+                cart.push({ ...product, quantity: qtyToAdd });
             }
             updateCartUI();
         }
@@ -878,7 +1086,7 @@
                     item.quantity += 10;
                 } else if (item.unitType === 'gram50') {
                     item.quantity += 50;
-                } else if (item.unitType === 'packet') {
+                } else if (item.unitType === 'packet' || item.unitType === 'bottle') {
                     item.quantity += 1;
                 } else {
                     item.quantity = Math.round((item.quantity + 0.25) * 100) / 100;
@@ -898,7 +1106,7 @@
                         removeFromCart(productId);
                         return;
                     }
-                } else if (item.unitType === 'packet') {
+                } else if (item.unitType === 'packet' || item.unitType === 'bottle') {
                     if (item.quantity > 1) {
                         item.quantity -= 1;
                     } else {
@@ -927,20 +1135,16 @@
                 return `${item.quantity} g`;
             } else if (item.unitType === 'packet') {
                 return `${item.quantity} pkt`;
+            } else if (item.unitType === 'bottle') {
+                return `${item.quantity} btl`;
             } else {
-                if (item.quantity < 1) {
-                    return `${Math.round(item.quantity * 1000)} g`;
-                } else {
-                    return `${item.quantity} kg`;
-                }
+                return item.quantity < 1 ? `${Math.round(item.quantity * 1000)} g` : `${item.quantity} kg`;
             }
         }
 
         function calculateItemTotal(item) {
             if (item.unitType === 'gram10' || item.unitType === 'gram50') {
                 return Math.round((item.price / 1000) * item.quantity);
-            } else if (item.unitType === 'packet') {
-                return Math.round(item.price * item.quantity);
             } else {
                 return Math.round(item.price * item.quantity);
             }
@@ -999,16 +1203,9 @@
         function toggleBankDetails() {
             const selectVal = document.getElementById('payment-method').value;
             const bankBox = document.getElementById('bank-info');
-            if (selectVal.includes('Online')) {
-                bankBox.style.display = 'block';
-            } else {
-                bankBox.style.display = 'none';
-            }
+            bankBox.style.display = selectVal.includes('Online') ? 'block' : 'none';
         }
 
-        // Automatically sends the order to the owner (via Formspree) without the
-        // customer ever leaving the site, then shows an on-site confirmation +
-        // printable receipt. No WhatsApp/email app needs to be opened manually.
         async function handleOrderSubmit(event) {
             event.preventDefault();
 
@@ -1040,7 +1237,6 @@
 
             const grandTotal = subtotalCost + deliveryFee;
 
-            // Fill the hidden fields so the owner's email (sent automatically via Formspree) has full order details
             document.getElementById('hidden-order-details').value =
                 orderSummary + `\nSubtotal: Rs. ${subtotalCost}\nDelivery Fee: Rs. ${deliveryFee}\nGrand Total: Rs. ${grandTotal}`;
             document.getElementById('hidden-grand-total').value = `Rs. ${grandTotal}`;
@@ -1108,7 +1304,6 @@
             document.getElementById('cart-summary').style.display = 'block';
         }
 
-        // INITIALIZE PAGE
         window.onload = function() {
             renderAllGrids();
             updateCartUI();
